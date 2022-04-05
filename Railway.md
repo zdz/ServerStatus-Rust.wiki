@@ -39,7 +39,7 @@ SRV_CONF=<粘贴你修改好的配置文件config.toml内容，第一次设置�
 
 ## 运行客户端测试
 ```
-# 在你的机器上运行客户端测试
+# 在你的机器上下载并运行客户端测试
 ./stat_client -a https://serverstatus-rust-production.up.railway.app/report -u h1 -p p1
 # 后面可以改为你自己的域名
 ./stat_client -a https://<你的域名>/report -u h1 -p p1
