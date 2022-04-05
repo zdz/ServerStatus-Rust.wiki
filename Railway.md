@@ -1,7 +1,7 @@
 
 # 部署到Railway.app
 
-不想看下面可以点这个模板，快速部署
+一键模板，快速部署Server
 [![Deploy on Railway](https://railway.app/button.svg)](https://railway.app/new/template/kzT46l?referralCode=pJYbdU)
 
 ##  注册
