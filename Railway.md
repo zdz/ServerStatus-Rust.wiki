@@ -37,7 +37,7 @@ https://raw.githubusercontent.com/zdz/ServerStatus-Rust/master/config.toml
 ![image](https://user-images.githubusercontent.com/152173/161700475-491d7c80-13d7-46e5-be10-8d4163c7a386.png)
 ![image](https://user-images.githubusercontent.com/152173/161700693-f0307f91-8914-4bcd-8f4f-783a5e06de76.png)
 
-## server 完毕，打开它自动生成的域名
+## 如上图显示绿色表示 部署 server 成功，打开它自动生成的域名
 ![image](https://user-images.githubusercontent.com/152173/161700799-e5fcd9ec-54d7-4c3a-9665-ce384c3cfe72.png)
 
 
