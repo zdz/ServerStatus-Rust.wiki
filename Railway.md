@@ -51,7 +51,7 @@ https://raw.githubusercontent.com/zdz/ServerStatus-Rust/master/config.toml
 ![image](https://user-images.githubusercontent.com/152173/161701282-658d5fd6-ac41-4a7e-908a-de1fce305a0d.png)
 
 ## 自定义域名
-在 Settings 找到 Service Domains修改自动生成的域名或者绑定你自己的域名，按提示设置好CNAME
+在 Settings 找到 Service Domains修改自动生成的域名或者绑定你自己的域名，按提示设置好CNAME，在Cloudflare设置可以把橙云点亮
 
 ![image](https://user-images.githubusercontent.com/152173/161701365-83405006-1dce-4aec-b2b2-1ea59f8cf20d.png)
 ![image](https://user-images.githubusercontent.com/152173/161701563-f34ec402-1b2e-4d9f-a275-731a0017b0a3.png)
