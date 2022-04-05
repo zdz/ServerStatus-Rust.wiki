@@ -11,7 +11,6 @@
 
 ![image](https://user-images.githubusercontent.com/152173/161699876-5894f699-444c-43f6-b6d0-ecfaa0636fc9.png)
 
-
 ![image](https://user-images.githubusercontent.com/152173/161699464-6f6fb365-95b1-4261-aa82-fdb62f8075c1.png)
 
 ## 选择你的代码库和分支
@@ -52,7 +51,8 @@ SRV_CONF=<粘贴你修改好的配置文件config.toml内容，第一次设置�
 ![image](https://user-images.githubusercontent.com/152173/161701365-83405006-1dce-4aec-b2b2-1ea59f8cf20d.png)
 ![image](https://user-images.githubusercontent.com/152173/161701563-f34ec402-1b2e-4d9f-a275-731a0017b0a3.png)
 
-## 添加修改机器，在 Variables, 修改 SRV_CONF 变量，把修改好的文件内容粘贴上去，然后她就会自动重新部署 
+## 添加修改机器
+在 Variables, 修改 SRV_CONF 变量，把修改好的文件内容粘贴上去，然后她就会自动重新部署 
 ![image](https://user-images.githubusercontent.com/152173/161701577-329eef48-2802-4342-b2d8-12dff279a839.png)
 
 
