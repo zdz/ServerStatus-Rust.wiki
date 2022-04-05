@@ -54,6 +54,9 @@ SRV_CONF=<粘贴你修改好的配置文件config.toml内容，第一次设置�
 
 ## 添加修改机器
 在 Variables, 修改 SRV_CONF 变量，把修改好的配置文件config.toml内容粘贴上去，然后她就会自动重新部署 
+配置文件可以先在本地用命令测试一下
+./stat_server -c config.toml -t
+
 ![image](https://user-images.githubusercontent.com/152173/161701577-329eef48-2802-4342-b2d8-12dff279a839.png)
 
 
