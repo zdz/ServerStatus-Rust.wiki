@@ -30,6 +30,10 @@ SRV_CONF=<粘贴你修改好的配置文件config.toml内容，第一次设置�
 
 首次部署会提示crash，是页面设置 SRV_CONF 提交没换行导致的，重新设置粘贴 SRV_CONF 变量即可，重新设置后，在Deployments 会自动重新部署
 
+注意是把完整的配置粘贴上去
+
+https://raw.githubusercontent.com/zdz/ServerStatus-Rust/master/config.toml
+
 ![image](https://user-images.githubusercontent.com/152173/161700475-491d7c80-13d7-46e5-be10-8d4163c7a386.png)
 ![image](https://user-images.githubusercontent.com/152173/161700693-f0307f91-8914-4bcd-8f4f-783a5e06de76.png)
 
