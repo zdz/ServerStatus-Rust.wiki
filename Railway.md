@@ -1,5 +1,5 @@
 
-# 部署到Railway.app
+# 在 Railway 部署探针 Server
 
 一键模板，快速部署Server
 [![Deploy on Railway](https://railway.app/button.svg)](https://railway.app/new/template/kzT46l?referralCode=pJYbdU)
@@ -57,9 +57,16 @@ https://raw.githubusercontent.com/zdz/ServerStatus-Rust/master/config.toml
 ![image](https://user-images.githubusercontent.com/152173/161701563-f34ec402-1b2e-4d9f-a275-731a0017b0a3.png)
 
 ## 添加修改机器
-在 Variables, 修改 SRV_CONF 变量，把修改好的配置文件config.toml内容粘贴上去，然后她就会自动重新部署 
+
+在 Variables, 修改 SRV_CONF 变量，把修改好的配置文件 config.toml 内容粘贴上去，然后她就会自动重新部署 
+
 配置文件可以先在本地用命令测试一下
+```
+# 测试配置文件是否有效
 ./stat_server -c config.toml -t
+# 根据配置发送测试消息，验证通知是否生效
+./stat_server -c config.toml --notify-test
+```
 
 ![image](https://user-images.githubusercontent.com/152173/161701577-329eef48-2802-4342-b2d8-12dff279a839.png)
 
