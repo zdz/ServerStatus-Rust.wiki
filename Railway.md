@@ -4,7 +4,7 @@
 一键模板，快速部署Server, 点 -> 
 [![Deploy on Railway](https://railway.app/button.svg)](https://railway.app/new/template/kzT46l?referralCode=pJYbdU)
 
-或者 先star，再 fork 到自己的账号下面
+或者 先在右上角 点 star，再 fork 到自己的账号下面
 
 <img width="600" alt="image" src="https://user-images.githubusercontent.com/152173/162917479-58b15ed6-13e9-4745-971b-4b7562d51821.png">
 
