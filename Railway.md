@@ -33,7 +33,7 @@ SRV_CONF=<粘贴你修改好的配置文件config.toml内容，第一次设置�
 
 ## 部署
 
-首次部署会提示crash，是页面设置 SRV_CONF 提交没法换行导致的，重新设置粘贴 SRV_CONF 变量即可，重新设置后，在Deployments 会自动重新部署
+首次部署会提示crash，是页面设置 SRV_CONF 提交没法换行导致的，等第一次部署crash后，在 Variables 重新编辑粘贴 SRV_CONF 变量即可，重新设置后，在 Deployments 会自动重新部署
 
 注意是把完整的配置粘贴上去
 
