@@ -1,8 +1,13 @@
 
 # 在 Railway 部署探针 Server
 
-一键模板，快速部署Server
+一键模板，快速部署Server, 点 -> 
 [![Deploy on Railway](https://railway.app/button.svg)](https://railway.app/new/template/kzT46l?referralCode=pJYbdU)
+
+或者 先star，再 fork 到自己的账号下面
+
+<img width="600" alt="image" src="https://user-images.githubusercontent.com/152173/162917479-58b15ed6-13e9-4745-971b-4b7562d51821.png">
+
 
 ##  注册
 先用你的github 登陆 https://railway.app/
@@ -28,7 +33,7 @@ SRV_CONF=<粘贴你修改好的配置文件config.toml内容，第一次设置�
 
 ## 部署
 
-首次部署会提示crash，是页面设置 SRV_CONF 提交没换行导致的，重新设置粘贴 SRV_CONF 变量即可，重新设置后，在Deployments 会自动重新部署
+首次部署会提示crash，是页面设置 SRV_CONF 提交没法换行导致的，重新设置粘贴 SRV_CONF 变量即可，重新设置后，在Deployments 会自动重新部署
 
 注意是把完整的配置粘贴上去
 
