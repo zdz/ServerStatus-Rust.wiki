@@ -5,7 +5,7 @@
 ###  1. 详细表
 版本要求 >= v1.4.0
 
-首先在 config.toml 配置 `admin_user` 和 `admin_pass`，如果没配置，会随机生成一组密码
+首先在 `config.toml` 配置 `admin_user` 和 `admin_pass`，如果没配置，会随机生成一组密码
 
 <img width="1180" alt="image" src="https://user-images.githubusercontent.com/152173/165542022-87c4ba0f-6c00-42fd-8ee7-42b2e033a7c1.png">
 
