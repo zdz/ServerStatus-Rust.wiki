@@ -1,4 +1,4 @@
-# ✨ Rust 版 ServerStatus 云探针
+# ✨ Rust 版 ServerStatus
 
 ## 功能说明
 
