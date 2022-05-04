@@ -21,4 +21,6 @@
 
 打开以下地址 `https://<your domain>/map`，输入后台用户名和密码，或者直接打开网址 `https://admin_user:admin_pass@<your domain>/map` 。
 
+注：同一机房相同坐标会覆盖显示为一个点
+
 <img width="1133" alt="image" src="https://user-images.githubusercontent.com/152173/165547405-b05d7511-3e96-4553-b59e-0e37fd21c433.png">
