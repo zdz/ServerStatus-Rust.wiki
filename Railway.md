@@ -1,6 +1,8 @@
 
 # 在 Railway 部署探针 Server
 
+**!!! Raiway 每月已限额 500 hours !!!**
+
 一键模板，快速部署Server, 点 -> 
 [![Deploy on Railway](https://railway.app/button.svg)](https://railway.app/new/template/kzT46l?referralCode=pJYbdU)
 
